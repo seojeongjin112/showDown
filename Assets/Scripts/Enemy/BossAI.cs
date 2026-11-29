@@ -33,6 +33,8 @@ namespace ArenaBreak.Enemy
         [Header("근접 타격 (추격 중 가까워졌을 때)")]
         [SerializeField] private float _meleeRange = 3f;
         [SerializeField] private float _meleeCooldown = 2.4f;
+        [Tooltip("느낌표가 뜬 뒤 칼이 닿기까지의 시간. 모션만으로는 너무 짧아 피할 틈이 없다")]
+        [SerializeField] private float _meleeWindup = 0.8f;
         [SerializeField] private int _meleeDamage = 2;
         [Tooltip("타격 순간에 이만큼 더 멀리 있어도 맞는다. 모션 중 살짝 물러난 경우를 봐준다")]
         [SerializeField] private float _hitMargin = 0.8f;
@@ -315,11 +317,13 @@ namespace ArenaBreak.Enemy
         {
             Stop();
             float duration = _animator.Duration(BossClip.Attack);
-            _animator.Play(BossClip.Attack);
-            StartWarning(duration * 0.5f);
+            // 칼을 휘두르는 모션의 중간이 타격 순간이라, 그 순간이 예고 끝과 맞도록 모션을 늦게 시작한다
+            float lead = Mathf.Max(0f, _meleeWindup - duration * 0.5f);
 
-            // 칼을 휘두르는 모션의 중간이 타격 순간이다
-            yield return new WaitForSeconds(duration * 0.5f);
+            StartWarning(_meleeWindup);
+            yield return new WaitForSeconds(lead);
+            _animator.Play(BossClip.Attack);
+            yield return new WaitForSeconds(_meleeWindup - lead);
             if (FlatDistance(_target.position) <= _meleeRange + _hitMargin)
             {
                 Hurt(_meleeDamage);
