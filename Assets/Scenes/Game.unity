@@ -37423,6 +37423,52 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 3, y: 12, z: 4.055555}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &242798691
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 242798692}
+  - component: {fileID: 242798693}
+  m_Layer: 0
+  m_Name: BossExitGateOpener_Stage1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &242798692
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 242798691}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 844557278}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &242798693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 242798691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d35f55402d6fc634385f2b821e1277a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaBreak.Core.EncounterClearGate
+  _zone: {fileID: 1383060367}
+  _gate: {fileID: 2021810118}
 --- !u!1 &242836033
 GameObject:
   m_ObjectHideFlags: 0
@@ -1310767,6 +1310813,8 @@ Transform:
   - {fileID: 722806488}
   - {fileID: 774491979}
   - {fileID: 379454350}
+  - {fileID: 2021810121}
+  - {fileID: 242798692}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &844638787
@@ -1478643,6 +1478691,160 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7372d3380a50c694689a37c995a81ad1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArenaBreak.Core.YawBillboard
+--- !u!1 &2021810117
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2021810121}
+  - component: {fileID: 2021810120}
+  - component: {fileID: 2021810119}
+  - component: {fileID: 2021810118}
+  m_Layer: 0
+  m_Name: BossExitGate_Stage1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2021810118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021810117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 045fe2017a0067545bc94af48901e58d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaBreak.Core.WaveGate
+  _closedSprite: {fileID: 21300000, guid: 62d875e19c7ec8144848e3f7f1ecc792, type: 3}
+  _openSprite: {fileID: 21300000, guid: 7a02a4dc1521a0c4daeec488fef66e97, type: 3}
+  _openingFrames:
+  - {fileID: 21300000, guid: bca33f37679eecb4fb3d3c30741cb64a, type: 3}
+  - {fileID: 21300000, guid: 4e576a3387d28f64481641ab903a7b33, type: 3}
+  - {fileID: 21300000, guid: 4a0dd7a6f1e7b2940816bee5ff2540b1, type: 3}
+  - {fileID: 21300000, guid: 5d921a6f9b20f6a469d5fe4368831f67, type: 3}
+  - {fileID: 21300000, guid: 65723ba6a1e1abd4bb75f609d75043cd, type: 3}
+  - {fileID: 21300000, guid: 4cc3db8e0f0218647a3385060faacf8a, type: 3}
+  - {fileID: 21300000, guid: a9b62715de83b9345b2f6429dc5c1e2b, type: 3}
+  - {fileID: 21300000, guid: e1a9e153c0ba55844a7baa41de67fa9a, type: 3}
+  - {fileID: 21300000, guid: 9cd643bc15b19e44097ff9efe105275b, type: 3}
+  _closingFrames:
+  - {fileID: 21300000, guid: bbd9a95abd7aafb4cb71040ca0ae3d73, type: 3}
+  - {fileID: 21300000, guid: 0f3cb3bb23bacb74bb5c2c7daa2d56f9, type: 3}
+  - {fileID: 21300000, guid: 8ea04db36ad811c4a8b4163e2c139550, type: 3}
+  - {fileID: 21300000, guid: 96043e17463422e418dcb660ee37026c, type: 3}
+  - {fileID: 21300000, guid: 49cd9f5c4f4ca4a4fab2a51622dd8f9c, type: 3}
+  - {fileID: 21300000, guid: 53e357f90934d0b409207ab2201838d1, type: 3}
+  - {fileID: 21300000, guid: f93dc078798ecc0449dbca36e73ed7ea, type: 3}
+  - {fileID: 21300000, guid: ae9e2bdfe08ba5546927968cad0addfb, type: 3}
+  - {fileID: 21300000, guid: 862e894f607895e4f9f86a851265fd49, type: 3}
+  _framesPerSecond: 10
+  _blocker: {fileID: 2021810119}
+  _startsOpen: 0
+  _openSound: {fileID: 8300000, guid: ae80133f58550bc4c88a2b3dd8e55d9d, type: 3}
+  _closeSound: {fileID: 8300000, guid: b7feb98939fbb2646879b85f4cde5386, type: 3}
+  _volume: 0.9
+--- !u!65 &2021810119
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021810117}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.7828571, y: 1.78, z: 0.22285713}
+  m_Center: {x: 0, y: 0.89, z: 0}
+--- !u!212 &2021810120
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021810117}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 354b88c874ba63440a5112bf51ff86e9, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 4
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 62d875e19c7ec8144848e3f7f1ecc792, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 2.08, y: 1.76}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!4 &2021810121
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021810117}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -35, y: 0, z: 51}
+  m_LocalScale: {x: 6.7307696, y: 6.7307696, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 844557278}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2021885693
 GameObject:
   m_ObjectHideFlags: 0

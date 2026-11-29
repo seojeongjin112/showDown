@@ -29,8 +29,14 @@ namespace ArenaBreak.Core
         private bool _triggered;
         private int _aliveCount;
         private int _lastPointIndex = -1;
+        // 다 내기 전에 살아 있는 적이 잠깐 0이 되는 순간(상한 때문에 다음 적을 기다리는 중)을 정리로 착각하지 않으려고 둔다
+        private bool _spawnFinished;
 
         public event Action<Health> EnemySpawned;
+
+        // 이 구역이 낼 적을 모두 내고 그 적이 모두 쓰러진 순간. 보스를 처치해야 열리는 문이 구독한다
+        public event Action Cleared;
+        public bool IsCleared { get; private set; }
 
         private void Reset()
         {
@@ -117,6 +123,9 @@ namespace ArenaBreak.Core
                     yield return interval;
                 }
             }
+
+            _spawnFinished = true;
+            TryRaiseCleared();
         }
 
         private void SpawnEnemy(GameObject prefab, Transform player)
@@ -140,10 +149,23 @@ namespace ArenaBreak.Core
             {
                 health.Died -= onDied;
                 _aliveCount--;
+                TryRaiseCleared();
             };
             health.Died += onDied;
 
             EnemySpawned?.Invoke(health);
+        }
+
+        // 웨이브 구역에 들어서며 치운 경우(DespawnAll)는 처치가 아니므로 여기로 오지 않게 그쪽에서는 부르지 않는다
+        private void TryRaiseCleared()
+        {
+            if (IsCleared || !_spawnFinished || _aliveCount > 0)
+            {
+                return;
+            }
+
+            IsCleared = true;
+            Cleared?.Invoke();
         }
 
         private Vector3 PickPosition(Transform player)
