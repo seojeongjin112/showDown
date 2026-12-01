@@ -70,3 +70,17 @@ showDown 사운드 출처
   "25 CC0 bang / firework SFX"  https://opengameart.org/content/25-cc0-bang-firework-sfx  Explosion_1(cannon_01), Explosion_2(bang_04)
   "Simple Fuse Sound"        https://opengameart.org/content/simple-fuse-sound         Fuse
   "Horse Trotting"           https://opengameart.org/content/horse-trotting            Wagon_Trot
+
+[BGM/*] 배경음악. 모두 OpenGameArt.org의 CC0 음원이며 원본 그대로 넣었다(파일 이름만 바꿈)
+  BGM_Title_Desert.mp3        로비(타이틀)
+    "Wild West Music" - Umplix                 https://opengameart.org/content/wild-west-music
+    desert_theme.zip 안의 "Desert Theme.mp3"
+  BGM_Stage1_Native.ogg       스테이지 1 - 원주민
+    "Krakatoa" - Kistol                        https://opengameart.org/content/krakatoa
+  BGM_Stage1_Boss_Chief.wav   스테이지 1 보스(대족장)
+    "March of Manganda" - Eldritch Grim        https://opengameart.org/content/march-of-manganda
+  BGM_Stage2_Outlaw.mp3       스테이지 2 - 무법자
+    "Wild West Music" - Umplix                 https://opengameart.org/content/wild-west-music
+    cowboy_theme.zip 안의 "The Cowboy's Theme.mp3"
+  BGM_Stage2_Boss_Wagon.mp3   스테이지 2 보스(무법자 마차)
+    "Western rock-metal song" - ShggothSlave   https://opengameart.org/content/western-rock-metal-song
