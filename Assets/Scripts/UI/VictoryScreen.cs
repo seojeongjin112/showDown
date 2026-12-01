@@ -13,6 +13,9 @@ namespace ArenaBreak.UI
         [SerializeField] private EncounterZone _finalBossZone;
         [SerializeField] private GameObject _root;
         [SerializeField] private Button _retryButton;
+        [Tooltip("비워 두면 다시 시작만 할 수 있다")]
+        [SerializeField] private Button _titleButton;
+        [SerializeField] private string _titleSceneName = "Title";
         // 시점·이동·공격 입력을 꺼야 한다. 시점 스크립트는 커서가 풀려 있으면 클릭으로 다시 잠가 버려서 버튼을 누를 수 없다
         [SerializeField] private Behaviour[] _disableOnVictory;
         [Tooltip("마지막 적이 쓰러지는 모습을 보여 줄 시간")]
@@ -47,6 +50,11 @@ namespace ArenaBreak.UI
             }
 
             _retryButton.onClick.AddListener(Retry);
+
+            if (_titleButton != null)
+            {
+                _titleButton.onClick.AddListener(GoToTitle);
+            }
         }
 
         private void OnDisable()
@@ -67,6 +75,11 @@ namespace ArenaBreak.UI
             }
 
             _retryButton.onClick.RemoveListener(Retry);
+
+            if (_titleButton != null)
+            {
+                _titleButton.onClick.RemoveListener(GoToTitle);
+            }
         }
 
         private void OnFinalBossSpawned(Health boss)
@@ -132,6 +145,11 @@ namespace ArenaBreak.UI
         private void Retry()
         {
             SceneReloader.Reload(this);
+        }
+
+        private void GoToTitle()
+        {
+            SceneReloader.Load(_titleSceneName, this);
         }
     }
 }
