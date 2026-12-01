@@ -21,6 +21,9 @@ namespace ArenaBreak.Enemy
         private MeleeAttack _attack;
         private Vector3 _restLocalPosition;
 
+        // 매복형 이동처럼 적 그림 전체를 끄고 켜는 쪽이 이 아이콘은 건드리지 않도록 알려 준다
+        public SpriteRenderer Icon => _icon;
+
         private void Awake()
         {
             _attack = GetComponent<MeleeAttack>();
