@@ -1275385,9 +1275385,9 @@ MonoBehaviour:
   - {fileID: 1854700177}
   - {fileID: 1101179712}
   _showDelay: 1.2
-  _stats: {fileID: 0}
-  _timeLabel: {fileID: 0}
-  _killsLabel: {fileID: 0}
+  _stats: {fileID: 2091211679}
+  _timeLabel: {fileID: 1736116272}
+  _killsLabel: {fileID: 1295040855}
   _timeFormat: "\uD50C\uB808\uC774 \uC2DC\uAC04  {0}"
   _killsFormat: "\uCC98\uCE58 \uC218  {0}"
 --- !u!1 &621564656
