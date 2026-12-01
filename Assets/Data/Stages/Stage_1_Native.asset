@@ -21,3 +21,5 @@ MonoBehaviour:
   _sunIntensity: 0.55
   _sunEulerAngles: {x: 50, y: 330, z: 0}
   _weaponDrops: {fileID: 11400000, guid: a587c33d0d4ab9d42a0a158a55c913c3, type: 2}
+  _music: {fileID: 8300000, guid: fd5c0ef95532f46408d0d4f6a88b9b3e, type: 3}
+  _bossMusic: {fileID: 8300000, guid: 13186775a8ee76946a5306b592403317, type: 3}
