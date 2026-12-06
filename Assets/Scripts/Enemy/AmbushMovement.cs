@@ -40,7 +40,7 @@ namespace ArenaBreak.Enemy
             _agent.updateRotation = false;
 
             _collider = GetComponent<Collider>();
-            _renderers = GetComponentsInChildren<SpriteRenderer>(true);
+            _renderers = GetBodyRenderers();
 
             if (_renderers.Length > 0)
             {
@@ -146,6 +146,21 @@ namespace ArenaBreak.Enemy
             {
                 _visual.localScale = _visualScale * EmergeStartScale;
             }
+        }
+
+        // 공격 예고 아이콘은 AttackWarning이 공격 준비 중에만 켜는 것이라, 튀어나올 때 몸과 함께 켜 버리면
+        // 첫 공격이 끝날 때까지 머리 위에 계속 떠 있게 된다. 그래서 숨기고 보이는 대상에서 뺀다
+        private SpriteRenderer[] GetBodyRenderers()
+        {
+            SpriteRenderer[] all = GetComponentsInChildren<SpriteRenderer>(true);
+            AttackWarning warning = GetComponent<AttackWarning>();
+
+            if (warning == null || warning.Icon == null)
+            {
+                return all;
+            }
+
+            return System.Array.FindAll(all, renderer => renderer != warning.Icon);
         }
 
         private void SetHidden(bool hidden)
