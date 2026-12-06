@@ -56995,6 +56995,7 @@ GameObject:
   m_Component:
   - component: {fileID: 379454350}
   - component: {fileID: 379454351}
+  - component: {fileID: 379454352}
   m_Layer: 0
   m_Name: BossGateOpener_Stage1
   m_TagString: Untagged
@@ -57031,6 +57032,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArenaBreak.Core.GateOpener
   _arena: {fileID: 1986068954}
   _gate: {fileID: 722806489}
+--- !u!114 &379454352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 379454349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24d1e848b4669a14f9b9c7abd11aca7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaBreak.Core.BossRoomLock
+  _bossZone: {fileID: 1383060367}
+  _entranceGate: {fileID: 722806489}
 --- !u!1001 &381699980
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1301025,6 +1301040,7 @@ GameObject:
   m_Component:
   - component: {fileID: 787401162}
   - component: {fileID: 787401163}
+  - component: {fileID: 787401164}
   m_Layer: 0
   m_Name: BossGateOpener_Stage2
   m_TagString: Untagged
@@ -1301061,6 +1301077,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArenaBreak.Core.GateOpener
   _arena: {fileID: 1492026499}
   _gate: {fileID: 1507383520}
+--- !u!114 &787401164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 787401161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24d1e848b4669a14f9b9c7abd11aca7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaBreak.Core.BossRoomLock
+  _bossZone: {fileID: 2133941628}
+  _entranceGate: {fileID: 1507383520}
 --- !u!43 &787429845
 Mesh:
   m_ObjectHideFlags: 0
