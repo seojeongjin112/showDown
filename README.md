@@ -66,13 +66,13 @@ exp (일정한 경험치 획득 시 업그레이드 및 상점 등장 )
 - 리더
 
 
-# 데미지 
+# 데미지 임시
 데미지 방식 : 칼 5, 창 7, 리볼러 5, 기관총 3, 윈체스터 10
 모든 무기 수정 할 수 있음
 
 
 
-체력 
+체력 임시
 기본 5
 레어 10
 에픽 15
@@ -135,15 +135,6 @@ exp (일정한 경험치 획득 시 업그레이드 및 상점 등장 )
 
 URP와 Input System은 `Packages/manifest.json`에 이미 들어 있어서 따로 설치하지 않아도 됩니다.
 
-## 필요한 에셋 (Unity Asset Store에서 각자 받기)  ====삭제====
-
-| 에셋 | 제작사 | 용도 | 설치되어야 하는 폴더 |
-|---|---|---|---|
-| **Micro Wild West** | Codematik | 지면 타일, 건물·소품 그림 | `Assets/Codematik/MicroWildWest` |
-| **2D Infinite Character Forge - Wild West Edition** (1.0.0 RC1) | Lucasoft Arts | 플레이어 캐릭터와 걷기·구르기 등 애니메이션 | `Assets/InfiniteCharacterForgeWildWest` |
-
-- 두 에셋의 라이선스와 사용 범위는 **각 에셋 스토어 페이지의 약관**을 따릅니다. 이 저장소는 에셋 원본을 제공하지 않습니다.
-- 에셋 이름으로 Asset Store에서 검색해 받으세요.
 
 ## 설치 순서
 
@@ -160,10 +151,9 @@ URP와 Input System은 `Packages/manifest.json`에 이미 들어 있어서 따�
 | 입력 | 동작 |
 |---|---|
 | **W A S D** | 이동 (카메라 방향 기준) |
-| **Space** | 구르기 (이동 중인 방향으로, 멈춰 있으면 마지막으로 움직인 방향) |
+| **Space** | 점프
 | **마우스 이동** | 카메라 회전 (좌우 360도, 위아래 5~30도) |
-| **Esc** | 마우스 커서 잠금 해제 |
-| **마우스 왼쪽 클릭** | 커서를 다시 잠그고 카메라 조작 재개 |
+
 
 화면 **중앙에서 조금 위**에 있는 십자 표시는 조준선입니다.
 
@@ -181,6 +171,8 @@ Assets/
   Prefabs/     Player, 건물 3D 박스 프리팹들
   Materials/   건물 머티리얼
   Sprites/UI/  조준선 이미지
+
+필요시 추가
 ```
 
 프로젝트 규약과 작업 규칙은 `CLAUDE.md`를 참고하세요.
