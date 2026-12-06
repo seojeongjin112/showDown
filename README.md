@@ -135,7 +135,7 @@ exp (일정한 경험치 획득 시 업그레이드 및 상점 등장 )
 
 URP와 Input System은 `Packages/manifest.json`에 이미 들어 있어서 따로 설치하지 않아도 됩니다.
 
-## 필요한 에셋 (Unity Asset Store에서 각자 받기)
+## 필요한 에셋 (Unity Asset Store에서 각자 받기)  ====삭제====
 
 | 에셋 | 제작사 | 용도 | 설치되어야 하는 폴더 |
 |---|---|---|---|
