@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e091b1762979e44791aaab138a9d1e2, type: 3}
+  m_Name: Weapon_Saber
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaBreak.Core.WeaponData
+  _displayName: "\uAD70\uB3C4"
+  _slotType: 0
+  _icon: {fileID: 21300000, guid: 625a679d5c7141e45ac28eff78d1b8dd, type: 3}
+  _ammoIcon: {fileID: 0}
+  _damage: 2
+  _range: 2.1
+  _distanceFalloff: 0
+  _falloffStartDistance: 4
+  _falloffEndDistance: 16
+  _minDamage: 1
+  _pellets: 1
+  _spreadDegrees: 0
+  _slowWhileFiring: 0
+  _firingMoveMultiplier: 0.4
+  _automatic: 0
+  _magazineSize: 0
+  _startReserve: 0
+  _maxReserve: 0
+  _ammoPackSize: 4
+  _fireFrames: []
+  _reloadFrames: []
+  _framesPerSecond: 18
+  _reloadFramesPerSecond: 0
+  _attackSound: {fileID: 8300000, guid: bd893dcdd1c249641b6b64f25feb2286, type: 3}
+  _reloadSound: {fileID: 0}
